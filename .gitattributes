@@ -1,0 +1,2 @@
+opencv_contrib/bin/* filter=lfs diff=lfs merge=lfs -text
+opencv_contrib/lib/* filter=lfs diff=lfs merge=lfs -text
